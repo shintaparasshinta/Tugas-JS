@@ -1,0 +1,1 @@
+console.log("ln(10) =", Math.log(10));

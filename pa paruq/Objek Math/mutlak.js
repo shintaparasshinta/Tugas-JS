@@ -1,0 +1,1 @@
+console.log("abs(-10) =", Math.abs(-10));

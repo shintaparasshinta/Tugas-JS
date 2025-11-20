@@ -1,0 +1,1 @@
+var haloDunia = new Function('console.log("Halo, Dunia!");');
